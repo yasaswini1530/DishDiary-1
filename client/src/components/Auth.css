@@ -1,0 +1,117 @@
+.auth-page {
+  min-height: calc(100vh - 62px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #FDF8F3;
+  padding: 2rem;
+}
+
+.auth-card {
+  background: #FFFCF9;
+  border: 1px solid rgba(61,35,20,0.12);
+  border-radius: 18px;
+  padding: 2.5rem;
+  width: 100%;
+  max-width: 400px;
+}
+
+.auth-brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.2rem;
+  color: #3D2314;
+  margin-bottom: 1.5rem;
+}
+
+.auth-brand span {
+  color: #D4A847;
+  font-style: italic;
+}
+
+.auth-card h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.6rem;
+  color: #3D2314;
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+
+.auth-sub {
+  font-size: 13px;
+  color: #8A7968;
+  margin-bottom: 1.5rem;
+}
+
+.auth-error {
+  background: #fce4ec;
+  color: #c62828;
+  border: 1px solid rgba(198,40,40,0.2);
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 13px;
+  margin-bottom: 1rem;
+}
+
+.form-group {
+  margin-bottom: 14px;
+}
+
+.form-label {
+  display: block;
+  font-size: 11px;
+  color: #8A7968;
+  margin-bottom: 5px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.form-input {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(61,35,20,0.15);
+  background: white;
+  font-size: 14px;
+  font-family: 'DM Sans', sans-serif;
+  color: #3D2314;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.form-input:focus {
+  border-color: #C4522A;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  background: #C4522A;
+  color: white;
+  border: none;
+  font-size: 15px;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 6px;
+  transition: background 0.2s;
+}
+
+.submit-btn:hover:not(:disabled) { background: #b04820; }
+.submit-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.auth-switch {
+  text-align: center;
+  margin-top: 1.2rem;
+  font-size: 13px;
+  color: #8A7968;
+}
+
+.auth-switch a {
+  color: #C4522A;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.auth-switch a:hover { text-decoration: underline; }
